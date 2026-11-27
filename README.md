@@ -13,17 +13,11 @@
 
 ---
 
-### 2. Descripción del proyecto
+### . Descripción del proyecto
 
 En esta sección se describe el propósito del sistema AULALOGIC, sus funcionalidades principales y la manera en que permite administrar la información académica de los estudiantes.
 
-[Escribe aquí tu descripción.]
-
-### 3. Objetivo general
-
-[Redacta el objetivo general del proyecto.]
-
-### 4. Objetivos específicos
+### . Objetivos específicos
 
 - Implementar el registro de estudiantes.
 - Aplicar validaciones para los datos ingresados.
