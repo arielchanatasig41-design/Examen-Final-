@@ -138,6 +138,3 @@ Documentar:
 | CP07 | Reporte académico | [Completar] |
 | CP08 | Guardado y recuperación | [Completar] |
 
-### 11. Evidencias de ejecución
-
-Agregar
