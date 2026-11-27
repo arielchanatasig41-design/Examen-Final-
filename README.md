@@ -8,9 +8,8 @@
 - **Variante:** E
 - **Lenguaje de programación:** Java
 - **Entorno de desarrollo:** Visual Studio Code
-- **Promedio mínimo de aprobación:** 15 puntos
-- **Autor:** [Escribe tu nombre]
-- **Fecha:** [Escribe la fecha]
+- **Autor:** Ariel Chanatasig
+- **Fecha:** 27/11/2026
 
 ---
 
